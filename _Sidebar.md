@@ -1,0 +1,5 @@
+  * [Home](https://github.com/RedByte1337/GraphSpy/wiki)
+  * [Installation](https://github.com/RedByte1337/GraphSpy/wiki)
+  * [Usage](https://github.com/RedByte1337/GraphSpy/wiki)
+    * [Placeholder](https://github.com/RedByte1337/GraphSpy/wiki)
+  * [Roadmap](https://github.com/RedByte1337/GraphSpy/wiki)
