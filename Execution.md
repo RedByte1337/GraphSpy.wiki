@@ -1,3 +1,5 @@
+This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the GraphSpy Usage section on this wiki.
+
 # Quick Start
 
 After [installing GraphSpy](https://github.com/RedByte1337/GraphSpy/wiki/Installation), running the GraphSpy application with its default configuration is as easy as running it without any arguments.
@@ -7,7 +9,7 @@ After [installing GraphSpy](https://github.com/RedByte1337/GraphSpy/wiki/Install
 graphspy
 
    ________                             _________
-  /       /  by RedByte1337    __      /        /      v1.0.1
+  /       /  by RedByte1337    __      /        /      vX.X.X
  /  _____/___________  ______ |  |__  /   _____/_____ ______ 
 /   \  __\_  __ \__  \ \____ \|  |  \ \_____  \\____ \   |  |
 \    \_\  \  | \/  __ \|  |_> |   \  \/        \  |_> \___  |
@@ -24,7 +26,7 @@ WARNING: This is a development server. Do not use it in a production deployment.
 Press CTRL+C to quit
 
 ```
-From that point, you can access GraphSpy by browsing to `http://127.0.0.1:5000`. 
+From that point, you can access GraphSpy by browsing to `http://127.0.0.1:5000`.
 
 (The warning message from Flask is normal and can be ignored.)
 
@@ -47,11 +49,23 @@ graphspy -i 0.0.0.0 -p 8080
 
 # Custom database
 
-By default, GraphSpy will connect to the default `database.db`.
+By default, GraphSpy will initialize and connect to the default `database.db`. While you can easily create and change between databases from the GraphSpy settings page after launching the application, the `-d <database_name>` allows you to select which database to connect to on launch.
+
+If no database with the provided name exists yet, GraphSpy will automatically create a new database.
+
+All databases are stored at `~/.gspy/databases/`. The folder structure is initialized at the first launch.
+
+```bash
+# Launch GraphSpy and connect to the acme.db database.
+# If it does not exist yet, GraphSpy will create it
+graphspy -d acme
+# OR
+graphspy -d acme.db
+```
 
 # Other arguments
 
-To check the other options 
+To check the other options available in GraphSpy, use the `-h` flag to display the help message.
 
 ```
 graphspy -h                                                                                                                                                                                                                                                                                                            
