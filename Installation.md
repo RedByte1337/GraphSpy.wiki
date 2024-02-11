@@ -23,7 +23,7 @@ After installation, GraphSpy can easily be executed from any location.
 graphspy -h
 ```
 
-# pip
+# Pip
 
 At this point in time, GraphSpy does not have very strict dependency requirements, so `pip` should work fine in most use cases as well. However, if you do encounter dependency conflicts when installing with pip directly, then you are on your own!
 
