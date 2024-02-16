@@ -2,23 +2,35 @@ GraphSpy can be installed in several ways. As long as you have Python3 available
 
 # Recommended installation (pipx)
 
-The following syntax should allow you to install GraphSpy on every operating system and make it available from your command line globally. 
+The following syntax should allow you to install GraphSpy on most operating systems and make it available from your command line globally. 
 
 Using `pipx` will ensure that there are no dependency conflicts.
 
 ```bash
 # Install pipx (skip this if you already have it)
-python3 -m pip install pipx
-python3 -m pipx ensurepath
+apt install pipx
+pipx ensurepath
 
 # Install the latest version of GraphSpy from pypi
-python3 -m pipx install graphspy
+pipx install graphspy
 # OR
-# Install the latest version of GraphSpy from Github
-python3 -m pipx install git+https://github.com/RedByte1337/GraphSpy
+# Install the latest version of GraphSpy from Github (requires git)
+pipx install git+https://github.com/RedByte1337/GraphSpy
+```
+For Windows, you might need some other syntax
+```bash
+# Install pipx (skip this if you already have it)
+python -m pip install pipx
+python -m pipx ensurepath
+
+# Install the latest version of GraphSpy from pypi
+python -m pipx install graphspy
+# OR
+# Install the latest version of GraphSpy from Github (requires git)
+python -m pipx install git+https://github.com/RedByte1337/GraphSpy
 ```
 
-After installation, GraphSpy can easily be executed from any location.
+After installation, GraphSpy can easily be executed from any location. If it doesn't work directly, try opening a new command prompt.
 ```bash
 graphspy -h
 ```
@@ -31,11 +43,11 @@ At this point in time, GraphSpy does not have very strict dependency requirement
 # Install the latest version of GraphSpy from pypi
 python3 -m pip install graphspy
 # OR
-# Install the latest version of GraphSpy from Github
+# Install the latest version of GraphSpy from Github (requires git)
 python3 -m pip install git+https://github.com/RedByte1337/GraphSpy
 ```
 
-After installation, GraphSpy can easily be executed from any location.
+After installation, GraphSpy can easily be executed from any location. If it doesn't work directly, try opening a new command prompt.
 ```bash
 graphspy -h
 ```
@@ -47,7 +59,7 @@ If you don't want to install GraphSpy on your system, you can also just clone th
 ```bash
 # Navigate to the directory where you want to clone the repository
 cd /opt
-# Clone the latest version from GitHub
+# Clone the latest version from GitHub (requires git)
 git clone https://github.com/RedByte1337/GraphSpy.git
 # Install the requirements manually
 cd GraphSpy
