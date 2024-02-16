@@ -17,7 +17,7 @@ pipx install graphspy
 # Install the latest version of GraphSpy from Github (requires git)
 pipx install git+https://github.com/RedByte1337/GraphSpy
 ```
-For Windows, you might need some other syntax
+For Windows, you might need to use the following syntax:
 ```bash
 # Install pipx (skip this if you already have it)
 python -m pip install pipx
