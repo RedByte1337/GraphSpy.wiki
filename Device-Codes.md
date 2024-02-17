@@ -20,7 +20,11 @@ The "user code" (i.e. the 9-character code which needs to be filled in to the ht
 
 The "device code" itself is what is used in the background to poll its status. In most cases, you will not need this, although you can view it if needed using the drop-down button.
 
+If the device code flow was successful, GraphSpy will automatically store the access and refresh token in its database. The tokens can be viewed from the `Access Tokens` and `Refresh Tokens` pages respectively. The description of these tokens will also note from which specific device code they were obtained.
+
 ![Device Codes Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/device_codes.png)
+
+*Note: While GraphSpy allows you to create multiple device codes and poll them all concurrently without any limit, I have noticed that Microsoft does start throttling you if you generate and poll an excessive amount of device codes from the same public IP address. From testing, I've found you can easily poll about 50 device codes at once without getting rate limited, but if you want to go a lot higher, you will most likely have to proxy your requests through different public IP addresses.*
 
 ## Polling thread
 
