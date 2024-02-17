@@ -24,7 +24,7 @@ If the device code flow was successful, GraphSpy will automatically store the ac
 
 ![Device Codes Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/device_codes.png)
 
-*Note: While GraphSpy allows you to create multiple device codes and poll them all concurrently without any limit, I have noticed that Microsoft does start throttling you if you generate and poll an excessive amount of device codes from the same public IP address. From testing, I've found you can easily poll about 50 device codes at once without getting rate limited, but if you want to go a lot higher, you will most likely have to proxy your requests through different public IP addresses.*
+*Note: While GraphSpy allows you to create multiple device codes and poll them all concurrently without any limit, I have noticed that Microsoft does start throttling you if you generate and poll an excessive amount of device codes from the same public IP address. From testing, I've found you can easily poll about **50 device codes at once** without getting rate limited, but if you want to go a lot higher, you will most likely have to proxy your requests through different public IP addresses.*
 
 ## Polling thread
 
