@@ -1,3 +1,9 @@
+* [Device Codes in GraphSpy](#Device-Codes-in-GraphSpy)
+  * [Generate a device code](#Generate-a-device-code)
+  * [Polling thread](#Polling-thread)
+* [Device Code Authentication](#Device-Code-Authentication)
+* [Device Code Phishing](#Device-Code-Phishing)
+
 # Device Codes in GraphSpy
 
 One of the key features of GraphSpy is the ability to generate and poll the status of multiple device codes at once.
