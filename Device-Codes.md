@@ -28,7 +28,7 @@ Note: If you stop and restart GraphSpy process in the middle of polling, this wi
 
 # Device Code Authentication
 
-This section will provide a brief summary of device code authentication. For more information, please refer to the [documentation](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-device-code).
+This section will provide a brief summary of device code authentication. For more information, please refer to the [Microsoft documentation](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-device-code).
 
 Device code authentication is intended to allow a user to log in to an application on one device (`Device A`), by signing in to their account on a different device (`Device B`).
 
