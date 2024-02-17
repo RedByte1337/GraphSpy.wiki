@@ -138,7 +138,7 @@ If the user reaches this final page, that means that you have now successfully g
 
 ![Successful sign in](https://github.com/RedByte1337/GraphSpy/assets/8005550/0041d16b-97cd-471e-b1ea-e0f1f015b715)
 
-If you utilized a FOCI client ID, your refresh token will allow you to obtain access tokens for any other FOCI application. This is explained in more detail on the Refresh Token page of this wiki.
+If you utilized a FOCI client ID, your refresh token will allow you to obtain access tokens for any other FOCI application. This is explained in more detail on the Refresh Token page of this wiki. These access tokens can be used in GraphSpy for various post-exploitation enumeration methods.
 
 Ok, so you got access, although there is one more thing you might need to take care of at this point. Depending on what you promised in your pretext, the user might expect to actually have access to a Teams Meeting or a document on SharePoint right? But instead, they see this vague message stating that they have signed in to the application on their device and that the window may be closed. However, since they were expecting something at this stage, this might be the only message they will fully read. 
 
