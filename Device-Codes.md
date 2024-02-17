@@ -136,14 +136,14 @@ If you crafted your pretext well, you want to make your victim believe that they
 
 If the user reaches this final page, that means that you have now successfully gained access to the account of the user. If you are using GraphSpy, you will see that the status of your device code will be updated to `SUCCESS`, and you will have received an access and refresh token for your victim. 
 
+![Successful sign in](https://github.com/RedByte1337/GraphSpy/assets/8005550/0041d16b-97cd-471e-b1ea-e0f1f015b715)
+
 If you utilized a FOCI client ID, your refresh token will allow you to obtain access tokens for any other FOCI application. This is explained in more detail on the Refresh Token page of this wiki.
 
-Ok so you got access, although there is one more thing you might need to take care of at this point. Depending on what you promised in your pretext, the user might expect to actually have access to a Teams Meeting or a document on SharePoint right? But instead, they see this vague message stating that they have signed in to the application on their device and that the window may be closed. However, since they were expecting something at this stage, this might be the only message they will fully read. 
+Ok, so you got access, although there is one more thing you might need to take care of at this point. Depending on what you promised in your pretext, the user might expect to actually have access to a Teams Meeting or a document on SharePoint right? But instead, they see this vague message stating that they have signed in to the application on their device and that the window may be closed. However, since they were expecting something at this stage, this might be the only message they will fully read. 
 
 Luckily, the message can easily be interpreted as that they signed in to the application on the device they are currently using: "on your device". Unlike previously, the message does not refer to it anymore with "another device in ...".
 
-From experience, I've noticed that users usually conclude that an error occurred which prevents them from gaining access to what they were trying to access, instead of suspecting that their account has been compromised at this point. This is good because it will not trigger the user to reset their credentials. However, they might instead reach out saying that "They can't join the meeting" or "download the file". At this point 
+From experience, I've noticed that users usually conclude that an error occurred which prevents them from gaining access to what they were trying to access, instead of suspecting that their account has been compromised at this point. This is good because it will not trigger the user to reset their credentials. However, they might instead reach out saying that "They can't join the meeting" or "download the file". From this point, all you need to do is to close the conversation or stall to buy time without raising additional suspicion. For instance, you might postpone the meeting to next week or state that you will deliver the "important document" through a different method.
 
-![Successful sign in](https://github.com/RedByte1337/GraphSpy/assets/8005550/0041d16b-97cd-471e-b1ea-e0f1f015b715)
-
-More information [here](https://aadinternals.com/post/phishing/#new-phishing-technique-device-code-authentication).
+But what if the user does get suspicious and resets their credentials? Well, then all the refresh tokens obtained before the password reset will be invalidated and will not allow new access tokens to be generated. However, access tokens can't be revoked by default (except when CAE is used). If the user resets their passwords 15 minutes after you obtained several access tokens with a validity of about 60 minutes, you will still be able to use those access tokens for the next 45 minutes until they actually expire! Better make these minutes count!
