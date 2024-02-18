@@ -1,28 +1,8 @@
-# Access Tokens
+* [Using Access Tokens](#using-access-tokens)
+* [Access Tokens Page](#access-tokens)
+  * [Access Tokens List](#access-tokens-list)
 
-The Access Tokens page contains the following main sections:
-* Add Access Token
-* Refresh To Access Token
-* Access Tokens List
-
-![Access Tokens Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_1.png)
-
-## Access Tokens List
-
-The bottom section of the page is where you can view all the access tokens that are currently stored in the GrapSpy database. Anytime GraphSpy obtains an access token through any means, it will store it in its database. For example:
-* Using a refresh token to create a new access token
-* Manually adding an access token
-* Using the device code flow
-
-Every time a new access token is stored, a unique incremental ID is automatically assigned to it. This ID acts as the primary key to interact with these access tokens. 
-
-If you want to copy the raw access token to your clipboard, you can click on the copy icon. To permanently delete an access token, the delete button can be used.
-
-GraphSpy also allows you to view the full decoded access token by using the dropdown arrow.
-
-![Access Tokens Details](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_2.png)
-
-### Using Access Tokens
+# Using Access Tokens
 
 If you want to use an access token through GraphSpy, you will have to set it as the "Active Access Token". Whenever GraphSpy performs an action that would require authentication, it will use the currently active access token to authenticate to the resource. 
 
@@ -77,6 +57,32 @@ The following table provides a brief overview of what resources and scopes are r
 | Outlook                                      | https://outlook.office365.com                              | *                                                                                                                                                                                                                                                                                                                                                                                                                              |
 
 Most functionality in GraphSpy is built to interact with the Microsoft Graph API. As such, you will usually want to utilize access tokens for the resource `https://graph.microsoft.com`.
+
+# Access Tokens Page
+
+The Access Tokens page contains the following main sections:
+* Add Access Token
+* Refresh To Access Token
+* Access Tokens List
+
+![Access Tokens Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_1.png)
+
+## Access Tokens List
+
+The bottom section of the page is where you can view all the access tokens that are currently stored in the GrapSpy database. Anytime GraphSpy obtains an access token through any means, it will store it in its database. For example:
+* Using a refresh token to create a new access token
+* Manually adding an access token
+* Using the device code flow
+
+Every time a new access token is stored, a unique incremental ID is automatically assigned to it. This ID acts as the primary key to interact with these access tokens. 
+
+If you want to copy the raw access token to your clipboard, you can click on the copy icon. To permanently delete an access token, the delete button can be used.
+
+GraphSpy also allows you to view the full decoded access token by using the dropdown arrow.
+
+![Access Tokens Details](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_2.png)
+
+
 
 
 
