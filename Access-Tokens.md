@@ -1,5 +1,5 @@
 * [Using Access Tokens](#using-access-tokens)
-* [Access Tokens Page](#access-tokens)
+* [Access Tokens Page](#access-tokens-page)
   * [Access Tokens List](#access-tokens-list)
 
 # Using Access Tokens
