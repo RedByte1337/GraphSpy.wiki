@@ -108,9 +108,6 @@ By default, the ID of the Active Refresh token is filled in the `Refresh Token i
 
 The `Activate access token` and `Store refresh token` checkboxes do exactly what they advertise. The `Activate access token` checkbox is enabled by default and will automatically activate the access token after it is requested.
 
-When a refresh token is used to obtain a new access token, Microsoft will also return a completely new refresh token. By default, GraphSpy will not save this new refresh token to its database. However, you can instruct GraphSpy to save this new refresh token using the `Store refresh token` option. This can be useful if your original refresh token is starting to near its default 90-day expiry date, as the newly obtained refresh token will once again be valid for up to 90 days. In theory, this can be indefinitely refreshed as long as you don't let it expire, unless an action occurs that triggers all refresh tokens for the user to be revoked (e.g. a password reset).
+When a refresh token is used to obtain a new access token, Microsoft will also return a completely new refresh token. By default, GraphSpy will not save this new refresh token to its database. However, you can instruct GraphSpy to save this new refresh token using the `Store refresh token` option. This can be useful if your original refresh token is starting to near its default 90-day expiry date, as the newly obtained refresh token will once again be valid for up to 90 days. In theory, this can be indefinitely refreshed as long as you don't let it expire, unless an action occurs that triggers all refresh tokens for the user to be revoked (e.g. a password reset). For any assessment shorter than 90 days, you probably do not need this.
 
 ![image](https://github.com/RedByte1337/GraphSpy/assets/8005550/219adeb1-8864-4ea8-9c35-dfce7b54619e)
-
-
-
