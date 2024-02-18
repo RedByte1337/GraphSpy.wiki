@@ -1,6 +1,8 @@
 * [Using Access Tokens](#using-access-tokens)
 * [Access Tokens Page](#access-tokens-page)
   * [Access Tokens List](#access-tokens-list)
+  * [Add Access Token](#add-access-token)
+  * [Refresh To Access Token](#refresh-to-access-token)
 
 # Using Access Tokens
 
@@ -61,9 +63,9 @@ Most functionality in GraphSpy is built to interact with the Microsoft Graph API
 # Access Tokens Page
 
 The Access Tokens page contains the following main sections:
-* Add Access Token
-* Refresh To Access Token
-* Access Tokens List
+* [Access Tokens List](#access-tokens-list)
+* [Add Access Token](#add-access-token)
+* [Refresh To Access Token](#refresh-to-access-token)
 
 ![Access Tokens Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_1.png)
 
@@ -76,15 +78,39 @@ The bottom section of the page is where you can view all the access tokens that 
 
 Every time a new access token is stored, a unique incremental ID is automatically assigned to it. This ID acts as the primary key to interact with these access tokens. 
 
+The checkmark icon (✓) is used to set the access token as the active access token.
+
 If you want to copy the raw access token to your clipboard, you can click on the copy icon. To permanently delete an access token, the delete button can be used.
 
 GraphSpy also allows you to view the full decoded access token by using the dropdown arrow.
 
 ![Access Tokens Details](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_2.png)
 
+## Add Access Token
 
+The top left section allows you to manually import an access token into GraphSpy. 
 
+GraphSpy will automatically extract all the necessary information from the access token itself. 
 
+A custom description can optionally be provided, which allows you to keep track of how you obtained this token.
+
+![image](https://github.com/RedByte1337/GraphSpy/assets/8005550/2034c2ce-c5bd-4baa-895b-fc564726a3ab)
+
+## Refresh To Access Token
+
+The top right section of the page allows you to create a new access token with a specific refresh token. 
+
+Both the Resource and Client ID fields come with a small list of the most common resources and client IDs you might want to use. However, you are free to manually enter any custom resource and client ID not defined by default as well.
+
+There is one special token that can be used in the Resource field as well. When setting the resource to `defined_in_token`, GraphSpy will use the resource linked to the refresh token itself.
+
+By default, the ID of the Active Refresh token is filled in the `Refresh Token id` field. If you want to use a different refresh token than the active one, the ID of that token can be selected manually.
+
+The `Activate access token` and `Store refresh token` checkboxes do exactly what they advertise. The `Activate access token` checkbox is enabled by default and will automatically activate the access token after it is requested.
+
+When a refresh token is used to obtain a new access token, Microsoft will also return a completely new refresh token. By default, GraphSpy will not save this new refresh token to its database. However, you can instruct GraphSpy to save this new refresh token using the `Store refresh token` option. This can be useful if your original refresh token is starting to near its default 90-day expiry date, as the newly obtained refresh token will once again be valid for up to 90 days. In theory, this can be indefinitely refreshed as long as you don't let it expire, unless an action occurs that triggers all refresh tokens for the user to be revoked (e.g. a password reset).
+
+![image](https://github.com/RedByte1337/GraphSpy/assets/8005550/219adeb1-8864-4ea8-9c35-dfce7b54619e)
 
 
 
