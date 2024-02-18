@@ -56,9 +56,9 @@ AppCatalog.Read.All Channel.ReadBasic.All Contacts.ReadWrite.Shared Files.ReadWr
 
 ![Access Token Side Bar 2](https://github.com/RedByte1337/GraphSpy/blob/master/images/token_side_bar_2.png)
 
-If you want to list which SharePoint sites exist, you will require either `Sites.Read.All` or `Sites.ReadWrite.All` according [to the documentation](https://learn.microsoft.com/en-us/graph/api/site-list?view=graph-rest-1.0&tabs=http#permissions). As we can see, we can receive the `Sites.ReadWrite.All` scope from the `Microsoft Teams` Client ID. This scope is not available when using the `Microsoft Office` Client ID for instance, so, so the `SharePoint Sites` tab will not work with such an access token.
+If you want to list which SharePoint sites exist, you will require either `Sites.Read.All` or `Sites.ReadWrite.All` according [to the documentation](https://learn.microsoft.com/en-us/graph/api/site-list?view=graph-rest-1.0&tabs=http#permissions). As we can see, we can receive the `Sites.ReadWrite.All` scope from the `Microsoft Teams` Client ID. This scope is not available when using the `Microsoft Office` Client ID for instance, so the `SharePoint Sites` tab will not work with such an access token.
 
-The following table provides a brief overview of what resources and scopes are required for which specific page:
+The following table provides a brief overview of what resources and scopes are required for which specific page. (You only need one of the scopes listed in the scopes column, not all of them.
 
 | Page                          | Resource                                                                                                                                                                                                        | Scope |
 | ---------------------- | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
