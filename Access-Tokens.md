@@ -7,7 +7,7 @@
 If you want to use an access token through GraphSpy, you will have to set it as the "Active Access Token". Whenever GraphSpy performs an action that would require authentication, it will use the currently active access token to authenticate to the resource. 
 
 There are multiple ways to set the active access token:
-* From the Access Tokens List on the Access Tokens page, click on the checkmark icon (✓) to activate a specific access token
+* From the [Access Tokens List](#access-tokens-list) on the Access Tokens page, click on the checkmark icon (✓) to activate a specific access token
 * On the Access Tokens page, enter the ID of the access token you wish to activate and click the `Set active token` button
 * From the `Token Options` Side Bar on any page, fill in the ID of the access token you wish to activate and click the `Set active access token` button 
 
