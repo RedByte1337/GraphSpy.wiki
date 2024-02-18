@@ -16,6 +16,10 @@ The bottom section of the page is where you can view all the access tokens that 
 
 Every time a new access token is stored, a unique incremental ID is automatically assigned to it. This ID acts as the primary key to interact with these access tokens. 
 
+If you want to copy the raw access token to your clipboard, you can click on the copy icon. To permanently delete an access token, the delete button can be used.
+
+GraphSpy also allows you to view the full decoded access token by using the dropdown arrow.
+
 ![Access Tokens Details](https://github.com/RedByte1337/GraphSpy/blob/master/images/access_tokens_2.png)
 
 ### Using Access Tokens
