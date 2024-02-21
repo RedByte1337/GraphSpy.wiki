@@ -71,7 +71,7 @@ After the user enters the code on the previous page, they will see a sign-in scr
 
 If the user is logging in from a browser/device where they do not have an active session already, they will be prompted to enter their email address and password. The user might also be prompted for MFA if that is required by the organization. 
 
-The second scenario, which is the most common in a corporate environment, is that the user is already logged in to their account. In this case, the user can simply select their account from the list. Depending on how long the last authentication was, the user might still be prompted for their password or to complete MFA. However, the fact that their account is already prefilled also tends to lower the barrier to continuing faster without paying too much attention to the message above it. (More on that later in the Device Code Phishing section)
+The second scenario, which is the most common in a corporate environment, is that the user is already logged in to their account. In this case, the user can simply select their account from the list. Depending on how long ago the last authentication was, the user might still be prompted for their password or to complete MFA. However, the fact that their account is already prefilled also tends to lower the barrier to continuing faster without paying too much attention to the message above it. (More on that later in the Device Code Phishing section)
 
 Remember, this is all happening on `Device B` while `Device A` is just still polling the status every 5 seconds.
 
