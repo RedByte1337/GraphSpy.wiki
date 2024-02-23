@@ -27,7 +27,7 @@ The Refresh Tokens page contains the following two sections:
 
 ## Refresh Tokens List
 
-The bottom section of the Refresh Tokens page shows a list of all refresh tokens stored in the GraphSpy database. If the refresh token was added through the device code flow, its description will automatically indicate through which device code (or more accurately which "user code") it was created. If the refresh token is created manually (see below), then the user can enter an optional custom description which can be used to indicate how this refresh token was obtained or for what it can be used.
+The bottom section of the Refresh Tokens page shows a list of all refresh tokens stored in the GraphSpy database. If the refresh token was added through the device code flow, its description will automatically indicate through which device code (or more accurately which "user code") it was created. If the refresh token is created manually ([see below](#add-refresh-token)), then the user can enter an optional custom description which can be used to indicate how this refresh token was obtained or for what it can be used.
 
 Unlike Access Tokens, Refresh Tokens are encrypted, so their data can't be decoded. However, the raw token can still be seen using the dropdown icon, or it can be directly copied to your clipboard using the Copy icon. 
 
