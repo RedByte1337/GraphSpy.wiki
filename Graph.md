@@ -5,7 +5,7 @@
 
 The Generic Graph Request page can be used to send custom API calls to resources with a specific access token. This is useful if you want a quick method of sending specific API calls that are not built-in to GraphSpy directly.
 
-The functionality was initially built for the Microsoft Graph API, although it can be used for any other APIs using the `Authorization: Bearer` header for authentication.
+The functionality was initially built for the [Microsoft Graph API](https://learn.microsoft.com/en-us/graph/api/overview?view=graph-rest-1.0), although it can be used for any other APIs using the `Authorization: Bearer` header for authentication.
 
 Simply define the URI you want to query and an optional body, and GraphSpy will automatically utilize the active access token for authentication when sending out the request.
 
