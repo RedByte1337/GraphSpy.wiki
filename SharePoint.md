@@ -20,12 +20,21 @@ Because of this, the SharePoint functionality in GraphSpy consists of the follow
 
 # SharePoint Sites
 
+* Access Token Resource: `https://graph.microsoft.com`
+* Required Scope: `Sites.Read.All` or `Sites.ReadWrite.All`
+
 ![SharePoint Sites Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_sites.png)
 
 # SharePoint Drives
 
+* Access Token Resource: `https://graph.microsoft.com`
+* Required Scope: `Files.Read`, `Files.ReadWrite`, `Files.Read.All`, `Files.ReadWrite.All`, `Sites.Read.All` or `Sites.ReadWrite.All`
+
 ![SharePoint Drives Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_drives.png)
 
 # SharePoint Files
+
+* Access Token Resource: `https://graph.microsoft.com`
+* Required Scope: `Files.Read`, `Files.ReadWrite`, `Files.Read.All`, `Files.ReadWrite.All`, `Sites.Read.All` or `Sites.ReadWrite.All`
 
 ![SharePoint Files Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_files.png)
