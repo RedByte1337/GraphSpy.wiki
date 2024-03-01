@@ -25,7 +25,7 @@ Because of this, the SharePoint functionality in GraphSpy consists of the follow
 
 Listing the available SharePoint sites will usually be the first thing you will want to do when you want to browse files on SharePoint. The Site Filter can be used if you are searching for any specific SharePoint site (e.g. IT, Security, HR, ...).
 
-To list all drives linked to a specific SharePoint site, you can click on the link icon in the table. This will automatically open the SharePoint Drives page in a new tab, prepopulated with the ID of that specific site.
+To list all drives linked to a specific SharePoint site, you can click on the link icon in the table. This will automatically open the [SharePoint Drives](#sharepoint-drives) page in a new tab, prepopulated with the ID of that specific site.
 
 ![SharePoint Sites Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_sites.png)
 
@@ -33,6 +33,10 @@ To list all drives linked to a specific SharePoint site, you can click on the li
 
 * Access Token Resource: `https://graph.microsoft.com`
 * Required Scope: `Files.Read`, `Files.ReadWrite`, `Files.Read.All`, `Files.ReadWrite.All`, `Sites.Read.All` or `Sites.ReadWrite.All`
+
+This page allows you to list all drives linked to a SharePoint site. For that, you need to know the Site ID of the SharePoint site you want to target. The easiest method of finding these Site IDs is by using the [SharePoint Sites](#sharepoint-sites) page, although you are free to enter a Site ID manually if you enumerated that through some other means.
+
+To view the files and folders inside of a Drive, simply click the link icon in the table, which will open the [SharePoint Files](#sharepoint-files) page in a new tab and show its content.
 
 ![SharePoint Drives Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_drives.png)
 
