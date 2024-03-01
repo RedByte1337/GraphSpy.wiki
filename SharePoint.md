@@ -23,6 +23,10 @@ Because of this, the SharePoint functionality in GraphSpy consists of the follow
 * Access Token Resource: `https://graph.microsoft.com`
 * Required Scope: `Sites.Read.All` or `Sites.ReadWrite.All`
 
+Listing the available SharePoint sites will usually be the first thing you will want to do when you want to browse files on SharePoint. The Site Filter can be used if you are searching for any specific SharePoint site (e.g. IT, Security, HR, ...).
+
+To list all drives linked to a specific SharePoint site, you can click on the link icon in the table. This will automatically open the SharePoint Drives page in a new tab, prepopulated with the ID of that specific site.
+
 ![SharePoint Sites Page](https://github.com/RedByte1337/GraphSpy/blob/master/images/sharepoint_sites.png)
 
 # SharePoint Drives
