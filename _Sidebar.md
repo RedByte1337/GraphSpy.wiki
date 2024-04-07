@@ -10,4 +10,5 @@
   * [Sharepoint](https://github.com/RedByte1337/GraphSpy/wiki/SharePoint)
   * [Outlook](https://github.com/RedByte1337/GraphSpy/wiki/Outlook)
 * [Database](https://github.com/RedByte1337/GraphSpy/wiki/Database)
+* [Release Notes](https://github.com/RedByte1337/GraphSpy/wiki/Release-Notes)
 * [Roadmap](https://github.com/RedByte1337/GraphSpy/wiki/Roadmap)
