@@ -1,4 +1,4 @@
-* [Generic Graph Requests](#generic-graph-requests)
+* [Custom API Requests](#custom-api-requests)
 * [Generic Search](#generic-search)
 
 # Custom API Requests
