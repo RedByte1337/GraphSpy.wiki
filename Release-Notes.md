@@ -1,0 +1,21 @@
+
+
+
+# Version 1.1.3 (7 April 2024)
+
+* Custom User Agent
+  * A custom user agent can now be defined on the Settings page
+  * This user agent will be used in every request initiated by the GraphSpy server
+  * By default, one of the latest user agents (at the time of this update) from Google Chrome on Windows will be used.
+* Access & Refresh Token modals
+  * It is now even easier to switch between different access and refresh tokens from any page.
+  * A "Select" button is present in every Access/Refresh Token ID field which will open an overview where every token is displayed and can be selected.
+
+# Version 1.1.0 - 1.1.2 (17 March 2024)
+
+* Custom API Requests
+  * Perform custom API requests to any API endpoint using access tokens from the GraphSpy database for authentication
+* Custom API Request Variables
+  * Create custom variables that will be replaced in the URI, Headers, and Body of custom API requests.
+* Custom API Request Templates
+  * Store API Request Templates into the database for easy reuse
