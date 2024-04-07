@@ -54,7 +54,7 @@ To save the current configuration of a request to the database, simply specify a
 * Variables
 * Body
 
-***Note:** Template Names are considered to be unique identifiers. If you specify a template name that already exists when clicking on the `Save` button, the configuration of the saved request template will be overwritten with your current configuration. This basically acts as an update functionality.*
+***Note:** Template Names are considered to be unique identifiers. If you specify a template name that already exists when clicking on the `Save` button, the configuration of the saved request template will be updated with your current configuration. This basically acts as an update functionality, although be careful to not unintentionally overwrite the configuration of templates you still want to keep.*
 
 Variable values can be left empty, or filled in to store a default value for those variables in the database.
 
