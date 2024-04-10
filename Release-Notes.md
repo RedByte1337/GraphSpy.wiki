@@ -1,5 +1,10 @@
 
+# Version 1.1.4 (10 April 2024)
 
+* Added some color ([@HuskyHacks](https://github.com/HuskyHacks) - [#1](https://github.com/RedByte1337/GraphSpy/pull/1))
+  * Device Code Table colors based on status
+  * Access Token Table colors based on expiry
+  * Added support for colored toast messages/notification 
 
 # Version 1.1.3 (7 April 2024)
 
