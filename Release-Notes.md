@@ -1,4 +1,12 @@
 
+# Version 1.2.0 (6 May 2024)
+
+* Microsoft Teams Module
+  * View conversations and chat messages
+  * Send chat messages in existing conversations using the rich text editor
+  * List members in a channel or teams space
+  * Display images and download anonymous files
+
 # Version 1.1.4 (10 April 2024)
 
 * Added some color ([@HuskyHacks](https://github.com/HuskyHacks) - [#1](https://github.com/RedByte1337/GraphSpy/pull/1))
