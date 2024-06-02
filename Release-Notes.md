@@ -1,4 +1,14 @@
 
+# Version 1.2.1 (2 June 2024)
+
+* Improved MS Teams Module
+  * List all internal users in the organization
+  * Search for external users
+  * Create new conversations (direct messages or group chats) with internal and external users
+  * Insert fake/forged message quotes in chat messages
+* Custom requests now also show the HTTP Response headers 
+* Improved all table layouts by using the correct DataTables dependencies for Bootstrap 5
+
 # Version 1.2.0 (6 May 2024)
 
 * Microsoft Teams Module
