@@ -1,4 +1,8 @@
 
+# Version 1.2.2 (15 June 2024)
+
+* Added file upload capabilities to OneDrive & SharePoint ([@pwnf](https://github.com/[pwnf](https://github.com/pwnf)) - [#2](https://github.com/RedByte1337/GraphSpy/pull/2))
+
 # Version 1.2.1 (2 June 2024)
 
 * Improved MS Teams Module
