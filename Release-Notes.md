@@ -1,4 +1,10 @@
 
+# Version 1.2.3 (08 July 2024)
+
+* Added support for the Azure AD v2.0 token endpoint, allowing to obtain access tokens based on scope instead of resource.
+  * Note: the v1 token endpoint based on resource is still available (and used by default), although some specific use cases will benefit from having the option to obtain access tokens through the v2.0 endpoint (For example; obtaining access tokens for the MicrosoftAppAccessPanel resource to be able to add any type of MFA method to backdoor the account. Stay tuned!)
+* Small fix for an issue that prevented all conversations to load in the MS Teams module when the resolve conversation names feature was used, but the conversation was not a proper MS Teams Chat or Channel.
+
 # Version 1.2.2 (15 June 2024)
 
 * Added file upload capabilities to OneDrive & SharePoint ([@pwnf](https://github.com/[pwnf](https://github.com/pwnf)) - [#2](https://github.com/RedByte1337/GraphSpy/pull/2))
