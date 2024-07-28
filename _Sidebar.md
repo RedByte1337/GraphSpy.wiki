@@ -5,7 +5,7 @@
   * [Device Codes](https://github.com/RedByte1337/GraphSpy/wiki/Device-Codes)
   * [Access Tokens](https://github.com/RedByte1337/GraphSpy/wiki/Access-Tokens)
   * [Refresh Tokens](https://github.com/RedByte1337/GraphSpy/wiki/Refresh-Tokens)
-  * [Refresh Tokens](https://github.com/RedByte1337/GraphSpy/wiki/MFA-Methods)
+  * [MFA Methods](https://github.com/RedByte1337/GraphSpy/wiki/MFA-Methods)
   * [Custom API Requests](https://github.com/RedByte1337/GraphSpy/wiki/Custom-API-Requests)
   * [Generic Search](https://github.com/RedByte1337/GraphSpy/wiki/Generic-Search)
   * [Files](https://github.com/RedByte1337/GraphSpy/wiki/Files)
