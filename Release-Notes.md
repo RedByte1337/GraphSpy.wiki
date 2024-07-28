@@ -1,4 +1,19 @@
 
+# Version 1.3.0 (28 July 2024)
+
+* MFA Methods module:
+  * List available and registered authentication options
+  * Delete registered MFA methods
+  * Create new MFA methods:
+    * Microsoft Authenticator App
+    * Custom OTP App
+    * Use GraphSpy as OTP App
+    * Security Keys (WebAuthn / FIDO2)
+      * Inspired by [deviceCode2SecurityKey](https://github.com/CompassSecurity/deviceCode2SecurityKey)
+    * Mobile/Office/Alternative Phones (SMS or call)
+    * Alternative email address
+* Request device codes with `ngcmfa` claim
+
 # Version 1.2.3 (08 July 2024)
 
 * Added support for the Azure AD v2.0 token endpoint, allowing to obtain access tokens based on scope instead of resource.
