@@ -110,7 +110,7 @@ The second issue that you might need to overcome is the warning messages provide
 
 Let's look back at the first warning message on the sign-in page after the user has just filled in the user code:
 
-> You're signing in to **<application_name>** on another device located in **<country>**. If it's not you, close this page.
+> You're signing in to **{application_name}** on another device located in **{country}**. If it's not you, close this page.
 
 The two key parts of this message which are emphasized in bold are the name of the application and the country. Naturally, this will probably be the only information that a user will read on this page, which is exactly what we can take advantage of. 
 
