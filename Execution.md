@@ -1,4 +1,4 @@
-This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the GraphSpy Usage section on this wiki.
+This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the [GraphSpy Usage](https://github.com/RedByte1337/GraphSpy/wiki/GraphSpy-Usage) section on this wiki.
 
 * [Quick start](#Quick-start)
 * [Custom interface](#Custom-interface)
