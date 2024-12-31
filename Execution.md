@@ -1,6 +1,12 @@
+* [Quick start](#Quick-start)
+* [Custom interface](#Custom-interface)
+* [Other arguments](#Other-arguments)
+* [Using a proxy](#Using-a-proxy)
+* [Running as a daemon](#Running-as-a-daemon)
+
 This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the GraphSpy Usage section on this wiki.
 
-# Quick Start
+# Quick start
 
 After [installing GraphSpy](https://github.com/RedByte1337/GraphSpy/wiki/Installation), running the GraphSpy application with its default configuration is as easy as running it without any arguments.
 
@@ -93,4 +99,34 @@ options:
 
 For more information, see https://github.com/RedByte1337/GraphSpy
 
+```
+
+# Using a proxy
+
+To proxy all HTTP(S) traffic made by the GraphSpy application (i.e. the server-side traffic from GraphSpy to the Internet), you can use the `https_proxy` environment variable.
+
+On Linux systems, this can be achieved as follows:
+```sh
+https_proxy=http://127.0.0.1:8080 graphspy
+```
+On Windows devices, the following syntax can be used from PowerShell:
+```ps1
+$env:HTTPS_PROXY = "http://127.0.0.1:8080"
+grahpspy
+```
+
+This can be useful for debugging purposes by routing the traffic to Burp Suite for example, or for OPSEC reasons (e.g. if you want to route the traffic through a compromised device inside of the client's network). You can also proxy the traffic through Burp Suite, and then configure Burp Suite to use a SOCKS proxy for example (Bupr Suite > Settings > Network > Connections > SOCKS proxy).
+
+To view the API calls sent between the browser and the GraphSpy server, configure a proxy in your browser itself as usual. (Refer to the [architecture section](https://github.com/RedByte1337/GraphSpy/wiki#architecture) for more information on the traffic flow from GraphSpy.
+
+# Running as a daemon
+
+If you want GraphSpy to run as a background process on a Linux system, you can use `setsid` to achieve this.
+
+For example:
+```sh
+# Switch to the root user
+sudo su
+# Run GraphSpy with any command line arguments, and save its command line output to a log file
+setsid /home/kali/.local/bin/graphspy -i 0.0.0.0 > /opt/gspy_log.txt 2>&1 < /dev/null &
 ```
