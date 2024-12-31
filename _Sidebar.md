@@ -1,3 +1,5 @@
+# Navigation
+
 * [Home](https://github.com/RedByte1337/GraphSpy/wiki)
 * [Installation](https://github.com/RedByte1337/GraphSpy/wiki/Installation)
 * [Execution](https://github.com/RedByte1337/GraphSpy/wiki/Execution)
