@@ -1,1 +1,1 @@
-The following sections will describe the main features and components of GraphSpy itself. If you are looking for how to launch GraphSpy in the first place, please refer to the [https://github.com/RedByte1337/GraphSpy/wiki/Execution](Execution) section instead.
+The following sections will describe the main features and components of GraphSpy itself. If you are looking for how to launch GraphSpy in the first place, please refer to the [Execution](https://github.com/RedByte1337/GraphSpy/wiki/Execution) section instead.
