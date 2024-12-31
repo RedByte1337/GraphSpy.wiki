@@ -1,10 +1,10 @@
+This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the GraphSpy Usage section on this wiki.
+
 * [Quick start](#Quick-start)
 * [Custom interface](#Custom-interface)
 * [Other arguments](#Other-arguments)
 * [Using a proxy](#Using-a-proxy)
 * [Running as a daemon](#Running-as-a-daemon)
-
-This page will describe the command line options available in GraphSpy. For information on how to use the application itself, refer to the GraphSpy Usage section on this wiki.
 
 # Quick start
 
