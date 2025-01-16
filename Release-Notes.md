@@ -1,4 +1,15 @@
 
+# Version 1.4.1 (16 January 2024)
+
+* Entra ID Module:
+  * List all users in Entra ID using Microsoft Graph access tokens
+  * Select which properties are requested for additional customization or OPSEC considerations
+  * Fully customize which properties are shown in the result table, and export the table to CSV or Excel
+  * Fetch additional information for a specific user to quickly highlight all useful information, such as its group memberships, role assignments, devices, app roles, and API permissions
+* All JSON text now uses color-coded syntax highlighting across all modules
+* All JSON can be easily copied using a copy button in the top right corner
+* UI improvements to more clearly show a loading animation in several modules for requests that may take a longer time to load.
+
 # Version 1.3.0 (28 July 2024)
 
 * MFA Methods module:
