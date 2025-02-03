@@ -1,3 +1,6 @@
+# Version 1.4.2 (16 January 2024)
+
+* Fixed saving of refresh tokens during device code authentication ([@fxai](https://github.com/fxai) - [#6](https://github.com/RedByte1337/GraphSpy/pull/6))
 
 # Version 1.4.1 (16 January 2024)
 
