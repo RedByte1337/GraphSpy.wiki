@@ -1,3 +1,7 @@
+# Version 1.4.3 (15 April 2024)
+
+* Fixed the MFA module after Microsoft deprecated the `account.activedirectory.windowsazure.com` endpoint. The MFA module now uses the `mysignins.microsoft.com` endpoints.
+
 # Version 1.4.2 (16 January 2024)
 
 * Fixed saving of refresh tokens during device code authentication ([@fxai](https://github.com/fxai) - [#6](https://github.com/RedByte1337/GraphSpy/pull/6))
