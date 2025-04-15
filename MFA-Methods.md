@@ -1,7 +1,7 @@
 (Documentation incomplete)
 
 ## Usage
-To use this module, access tokens with an audience of `0000000c-0000-0000-c000-000000000000` are required. It only seems possible to obtain this using the v2 Oauth2 token endpoint, so make sure to obtain the token through the new v2 API as shown below.
+To use this module, access tokens with an audience of `19db86c3-b2b9-44cc-b339-36da233a3be2` are required. It only seems possible to obtain this using the v2 Oauth2 token endpoint, so make sure to obtain the token through the v2 API by setting the scope to `19db86c3-b2b9-44cc-b339-36da233a3be2/.default openid offline_access`. For the client ID, the 'Microsoft Azure CLI' or 'Microsoft Azure PowerShell' FOCI Client IDs will work fine.
 
 ![image](https://github.com/user-attachments/assets/3f43ed3b-9c08-4bb5-8aa8-ac6985fd7582)
 
