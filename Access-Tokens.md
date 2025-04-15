@@ -33,7 +33,7 @@ The resource needs to match the specific API which is used. For instance, if you
 
 Secondly, the Scope is also important as this actually defines which privileges you have over specific types of objects. For instance, if you want to view the files in the user's OneDrive, you will require one of the following scopes: `Files.Read`, `Files.Read.All`, `Files.ReadWrite`, `Files.ReadWrite.All`, ...
 
-While you can't directly control which scopes you get in most cases (because Microsoft ignores whatever scopes you request), you can still indirectly influence what kind of scope you are going to receive. In fact, Microsoft seems to look at the Client ID in the access token request, and will automatically set the required scopes which Microsoft believes are required for that specific type of client.
+While you can't directly control which scopes you get in most cases (without requiring user/admin consent), you can still indirectly influence what kind of scope you are going to receive. In fact, Microsoft seems to look at the Client ID in the access token request, and will automatically (`.default`) set the required scopes which Microsoft believes are required for that specific type of client. (Microsoft pre-consented these scopes for their first-party Client IDs.)
 
 For instance, when you request an access token for the Microsoft Graph API resource with the Client ID of `Microsoft Teams`, you will always receive the following scope:
 ```
