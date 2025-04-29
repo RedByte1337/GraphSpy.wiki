@@ -1,12 +1,23 @@
-# Version 1.4.3 (15 April 2024)
+# Version 1.5.0 (29 April 2025)
+
+* Released Outlook Graph Module:
+  * List and read emails directly with a Microsoft Graph access token
+  * Send new emails or reply to existing emails with a fully featured HTML email editor
+  * List and read emails of shared mailboxes that are accessible to the user (requires the `Mail.Read.Shared` scope, which can be obtained with an Outlook Mobile access token)
+  * Mark emails as (un)read or delete emails from the user's mailbox
+  * Use custom search queries to identify sensitive information in emails
+  * Download email attachments
+* Added a support button so you can [support GraphSpy's development](https://github.com/sponsors/RedByte1337)
+
+# Version 1.4.3 (15 April 2025)
 
 * Fixed the MFA module after Microsoft deprecated the `account.activedirectory.windowsazure.com` endpoint. The MFA module now uses the `mysignins.microsoft.com` endpoints.
 
-# Version 1.4.2 (16 January 2024)
+# Version 1.4.2 (16 January 2025)
 
 * Fixed saving of refresh tokens during device code authentication ([@fxai](https://github.com/fxai) - [#6](https://github.com/RedByte1337/GraphSpy/pull/6))
 
-# Version 1.4.1 (16 January 2024)
+# Version 1.4.1 (16 January 2025)
 
 * Entra ID Module:
   * List all users in Entra ID using Microsoft Graph access tokens
