@@ -1,3 +1,7 @@
+# Version 1.5.1 (10 May 2025)
+
+* Fixed FIDO2 key registration in the MFA module ([@headszot](https://github.com/headszot) - [#7](https://github.com/RedByte1337/GraphSpy/pull/7)
+
 # Version 1.5.0 (29 April 2025)
 
 * Released Outlook Graph Module:
