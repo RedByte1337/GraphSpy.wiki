@@ -18,6 +18,8 @@ Note that just clicking on an email will not mark it as read, so you don't have 
 
 You can list the emails in other folders as well by opening the dropdown. All folders which exist in the mailbox of the user will automatically be fetched, however, if you switched access tokens, you can use the reload icon next to the folder input to fetch the folders again with the current access token. Next to the folder name, the amount of unread emails, as well as the total amount of emails will be listed. (e.g. In the following screenshot, the `Inbox` folder has 992 total emails, of which 3 are unread).
 
+To view the full raw email details with all metadata and fields in JSON format, you can click on one of the info icons (i) next to the email subject in the email list pane.
+
 ![Outlook Graph Overview](https://github.com/RedByte1337/GraphSpy/blob/master/images/outlook_graph_overview.png?raw=true)
 
 # Limit & Skip
