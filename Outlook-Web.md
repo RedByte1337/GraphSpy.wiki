@@ -1,3 +1,9 @@
+***
+
+### Note: Microsoft seems to have done some changes that fixed the technique used by GraphSpy to open the mailbox of the user in the Outlook Web with an access token. It still works in some scenarios, but more often than not, it will not work anymore. Therefore, I have now added a new [Outlook Graph module](https://github.com/RedByte1337/GraphSpy/wiki/Outlook-Graph) that can be used with an MsGraph token instead. Feel free to test out the Outlook Web technique, however, if it doesn't work, your best bet will be to use an MsGraph token instead.
+
+***
+
 The Outlook module of GraphSpy is most likely one of the simplest, yet it is one of the most powerful as well.
 
 This is because a simple access token for `https://outlook.office365.com/` can be used to open the mailbox of the target user on a new page, providing access to any functionality that you would expect to have in the Outlook Web Mail application.
