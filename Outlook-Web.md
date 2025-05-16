@@ -2,7 +2,7 @@ The Outlook module of GraphSpy is most likely one of the simplest, yet it is one
 
 This is because a simple access token for `https://outlook.office365.com/` can be used to open the mailbox of the target user on a new page, providing access to any functionality that you would expect to have in the Outlook Web Mail application.
 
-To use it, simply request an access token for the `https://outlook.office365.com/` resource (this is a FOCI client!), and click on the `Set access token` button to populate the Access Token field below. Then, click on the `Open outlook` button to open the mailbox of the user.
+To use it, simply request an access token for the `https://outlook.office365.com/` resource (can be obtained using a FOCI client!), and click on the `Set access token` button to populate the Access Token field below. Then, click on the `Open outlook` button to open the mailbox of the user.
 
 ![Outlook 1](https://github.com/RedByte1337/GraphSpy/blob/master/images/outlook_1.png?raw=true)
 
