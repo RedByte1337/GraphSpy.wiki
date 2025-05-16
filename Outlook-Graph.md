@@ -1,7 +1,7 @@
 * [Intro](#Intro)
 * [Basic Usage](#Basic-Usage)
-* [Limit & Skip](#Limit---Skip
-* [Search Functionality](#Search Functionality)
+* [Limit & Skip](#Limit--Skip)
+* [Search Functionality](#Search-Functionality)
 * [Sending Emails](#Sending-Emails)
 
 # Intro
