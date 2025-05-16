@@ -1,5 +1,6 @@
 * [Using Access Tokens](#using-access-tokens)
 * [Access Tokens Page](#access-tokens-page)
+  * [Module Resource & Scope Overview](#Module-Resource--Scope-Overview)
   * [Access Tokens List](#access-tokens-list)
   * [Add Access Token](#add-access-token)
   * [Refresh To Access Token](#refresh-to-access-token)
