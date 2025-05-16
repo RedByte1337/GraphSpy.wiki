@@ -1,3 +1,9 @@
+* [Intro](#Intro)
+* [Basic Usage](#Basic-Usage)
+* [Limit & Skip](#Limit---Skip
+* [Search Functionality](#Search Functionality)
+* [Sending Emails](#Sending-Emails)
+
 # Intro
 
 Sometimes the technique used in the [Outlook Web module](https://github.com/RedByte1337/GraphSpy/wiki/Outlook-Web) just doesn't work to open the Outlook Web page using an outlook access token. In that case, you can use an access token for the MsGraph API (`https://graph.microsoft.com`) with the `Mail.Read(Write)` claim to access the mailbox of the user with the Outlook Graph module.
