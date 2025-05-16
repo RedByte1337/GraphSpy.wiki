@@ -1,7 +1,7 @@
 * [Intro](#Intro)
 * [Entra ID Users](#Entra-ID-Users)
   * [Users Overview](#Users-Overview)
-  * [Users Details](#User-Details)
+  * [User Details](#User-Details)
 
 # Intro
 
