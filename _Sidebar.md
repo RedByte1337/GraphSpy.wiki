@@ -15,6 +15,7 @@
   * [Outlook Web](https://github.com/RedByte1337/GraphSpy/wiki/Outlook-Web)
   * [Outlook Graph](https://github.com/RedByte1337/GraphSpy/wiki/Outlook-Graph)
   * [MS Teams](https://github.com/RedByte1337/GraphSpy/wiki/MS-Teams)
+  * [Entra ID](https://github.com/RedByte1337/GraphSpy/wiki/Entra-ID)
 * [Database](https://github.com/RedByte1337/GraphSpy/wiki/Database)
 * [Release Notes](https://github.com/RedByte1337/GraphSpy/wiki/Release-Notes)
 * [Roadmap](https://github.com/RedByte1337/GraphSpy/wiki/Roadmap)
