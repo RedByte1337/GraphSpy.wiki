@@ -1,3 +1,29 @@
+# Version 1.6.1 (31 December 2025)
+
+* Refactoring - Migrate to modern PyPA packaging with PEP 621 ([@n3rada](https://github.com/n3rada) - [#15](https://github.com/RedByte1337/GraphSpy/pull/15))
+
+# Version 1.6.0 (23 December 2025)
+
+* Added support for version 2 of the Microsoft OAuth2 token endpoint
+* Device Certificates
+  * Create new Entra ID Joined or Registered device objects using access tokens directly from within GraphSpy
+  * Import Device Certificates/Keys from a compromised device, or created using a different tool
+  * Use the device certificate and key to generate Primary Refresh Tokens for a user
+* Primary Refresh Token (PRT) support
+  * Generate PRTs from within GraphSpy
+  * Import PRTs from other tools or from compromised devices
+  * Generate access tokens with PRTs
+  * Generate PRT Cookies that can be imported into your browser to gain full access to any web application integrated with SSO.
+* Windows Hello for Business (whfb)
+  * Register WinHello keys using a user's access token linked to a joined/registered device
+  * Import WinHello keys in GraphSpy from a compromised device, or from a different tool
+  * Use WinHello keys to generate new Primary Refresh Tokens for the user, without needing any additional credentials or tokens (-> Very strong persistence)
+* Added support for automatic actions that will be performed instantly after a successful device code authentication
+  * Currently supports two auto-actions: 
+    1. Registering/Joining a device + Obtaining a PRT
+    2. Everything in the previous action + Enrolling WinHello4Business for the new device to obtain WinHello keys
+* Added device code login URL hints on the Device Code page
+
 # Version 1.5.1 (10 May 2025)
 
 * Fixed FIDO2 key registration in the MFA module ([@headszot](https://github.com/headszot) - [#7](https://github.com/RedByte1337/GraphSpy/pull/7))
