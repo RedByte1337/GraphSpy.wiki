@@ -1,11 +1,13 @@
 (Documentation incomplete)
 
 ## Usage
-To use this module, access tokens with an audience of `19db86c3-b2b9-44cc-b339-36da233a3be2` are required. It only seems possible to obtain this using the v2 Oauth2 token endpoint, so make sure to obtain the token through the v2 API by setting the scope to `19db86c3-b2b9-44cc-b339-36da233a3be2/.default openid offline_access`. For the client ID, the 'Microsoft Azure CLI' or 'Microsoft Azure PowerShell' FOCI Client IDs will work fine.
+To use this module, access tokens with an audience of `19db86c3-b2b9-44cc-b339-36da233a3be2` are required. It only seems possible to obtain this using the v2 Oauth2 token endpoint, so make sure to obtain the token through the v2 API by setting the scope to `19db86c3-b2b9-44cc-b339-36da233a3be2/.default openid offline_access`. For the client ID, the 'Microsoft Azure CLI' or 'Microsoft Azure PowerShell' Client IDs will work fine.
+
+_(Note: 'Microsoft Azure CLI' and 'Microsoft Azure PowerShell' are not FOCI Client IDs anymore after restrictions implemented by Microsoft in 2025! You can still use the MFA module, but you will need to rely on non-FOCI clients!)_
 
 ![image](https://github.com/user-attachments/assets/3f43ed3b-9c08-4bb5-8aa8-ac6985fd7582)
 
-To add/remove FIDO security keys,you also need a fresh access token with the `ngcmfa` value in the `amr` claim. For all other MFA methods (Authenticator App, TOTP, mobile phone, email, ...), this claim is NOT required.
+To add/remove FIDO security keys, you also need a fresh access token with the `ngcmfa` value in the `amr` claim. For all other MFA methods (Authenticator App, TOTP, mobile phone, email, ...), this claim is NOT required.
 
 This claim can be specifically requested during the creation of the device code, and will force the victim user to use MFA during the device code authentication with that code.
 
