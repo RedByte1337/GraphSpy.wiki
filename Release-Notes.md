@@ -1,3 +1,17 @@
+# Version 1.7.0 (13 April 2026)
+
+* Huge Refactoring - Decompose cli.py into layered package structure ([@n3rada](https://github.com/n3rada) - [#18](https://github.com/RedByte1337/GraphSpy/pull/18))
+* Improved logging based on loguru ([@n3rada](https://github.com/n3rada))
+  * Additional `--trace` and `--log-level` arguments added
+  * Better formatting with color coding
+  * Saved to the `graphspy\logs\graphspy.logs` file by default
+  * Use `--utc` to view logs in UTC time. Still defaults to local system time instead.
+* Default graphspy directory moved to align with the XDG specification ([@n3rada](https://github.com/n3rada))
+  * Database and log folders moved from the `~\.gspy` directory, to `%appdata%\graphspy\` on Windows and `$XDG_DATA_HOME/graphspy` (= `~/.local/share/graphspy`) on Linux 
+* Replaced Flask by Waitress for production usage ([@n3rada](https://github.com/n3rada))
+  * When running GraphSpy in production, it will be served by Waitress now.
+  * For development with auto reloading and debugging, you can run it with Flask using `--dev`
+
 # Version 1.6.1 (31 December 2025)
 
 * Refactoring - Migrate to modern PyPA packaging with PEP 621 ([@n3rada](https://github.com/n3rada) - [#15](https://github.com/RedByte1337/GraphSpy/pull/15))
