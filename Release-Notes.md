@@ -1,3 +1,11 @@
+# Version 1.7.1 (28 April 2026)
+
+* Improved Entra ID Users module
+  * Now supports exporting the table to JSON, and re-importing the JSON file into GraphSpy later to avoid needing to request the data each time.
+* Added `--proxy` argument
+  * Use `--proxy` to proxy all backend HTTP(S) requests from the GraphSpy server through your web proxy (e.g. Burp Suite).
+  * When `--proxy` is used, HTTPS certificate verification will be disabled to avoid running into certificate trust chain issues.
+
 # Version 1.7.0 (13 April 2026)
 
 * Huge Refactoring - Decompose cli.py into layered package structure ([@n3rada](https://github.com/n3rada) - [#18](https://github.com/RedByte1337/GraphSpy/pull/18))
