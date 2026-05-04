@@ -1,3 +1,16 @@
+# Version 1.8.0 (04 May 2026)
+
+* New Entra ID Groups Module
+  * List all Entra ID Groups
+  * Open additional details of a group, such as its memberships, linked SharePoint sites, and Microsoft Teams channels
+  * Recursive enumeration of Group and User memberships through the details modals
+  * Export groups list to JSON for later re-importing
+* New Entra ID Roles Module
+  * Enumerate both eligible and active role assignments for the entire directory using the undocumented Azure MS-PIM API (FOCI resource)
+  * Export roles list to JSON for later re-importing
+* Use the v2 token endpoint with PRT tokens
+* Added a GraphSpy Favicon (Credits to ChatGPT)
+
 # Version 1.7.1 (28 April 2026)
 
 * Improved Entra ID Users module
